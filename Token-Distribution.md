@@ -28,7 +28,7 @@ Part of the tokens sold by Ti-Blockchain Foundation will be used for:
 
 * **法律费用：** 针对未来可能出现的某些突发法律事件，我们需要保留一部分应急资金。保证项目可以在正确的道路上得到长远的发展。
 
-&emsp;&emsp;**Legal Budget: **emergency fund for future legal affairs to make sure that the project will develop in the right direction for a long time. 
+&emsp;&emsp;**Legal Budget: ** emergency fund for future legal affairs to make sure that the project will develop in the right direction for a long time. 
 
 * **市场营销费用：** 由于TV是一个非常广泛的项目，可以垂直涉足多个领域，因此TV需要和多领域内的多家机构和用户保持良好的关系，TV基金会同时也会把一部分代币回馈给社区内的支持者们。
 
