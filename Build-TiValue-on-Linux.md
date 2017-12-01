@@ -26,10 +26,10 @@
 
  Using the following commands:
 
-    _qmake_
+   _qmake_
 
-    Then a file Makefile will have been generated in the current directory.
+   Then a file Makefile will have been generated in the current directory.
 
-    _make_
+   _make_
 
-    Once the build has completed successfully, a usable installation tiValue will have been produced in the current directory. 
+   Once the build has completed successfully, a usable installation tiValue will have been produced in the current directory. 
