@@ -1,12 +1,14 @@
-`
 <?php
+
 set_time_limit(5000);
+
 function headInfo($method){
 	$obj->id         = "1";
 	$obj->jsonrpc    = "2.0";
 	$obj->method     = $method;
 	return $obj;
 }
+
 function login($socket,$rpcUsername,$rpcPassword){
 	$flg=false;
 	$obj = headInfo("login");
@@ -28,6 +30,7 @@ function login($socket,$rpcUsername,$rpcPassword){
 	return $flg;
 	
 }
+
 function openWall(){
 	
 	$wallUserName="tvwallet";
@@ -55,6 +58,7 @@ function openWall(){
 	return true;
 	
 }
+
 function getbalance(){
 	
 	$service_port = 63695;
@@ -80,6 +84,7 @@ function getbalance(){
 		echo json_encode($Info);
 	}
 }
+
 function sendCoinToAddr(){
 		
 	$service_port = 63695;
@@ -109,7 +114,8 @@ function sendCoinToAddr(){
 		} 
 			
 	}
-}	
+}
+	
 function getTransactionDetail(){
 		
 	$service_port = 63695;
@@ -135,7 +141,8 @@ function getTransactionDetail(){
 		} 
 			
 	}
-}	
+}
+	
 function getAccountAddr(){
 	
 	$service_port = 63695;
@@ -159,6 +166,7 @@ function getAccountAddr(){
 			
 	}
 }
+
 function getblockCount(){
 		
 	$service_port = 63695;
@@ -176,6 +184,7 @@ function getblockCount(){
 		echo json_encode($Info);
 	} 
 }
+
 function rpcClient($method,$params,$service_port,$address,$rpcUsername,$rpcPassword){
 	$returnInfo = "";
 	$socket = socket_create(AF_INET, SOCK_STREAM, SOL_TCP);
@@ -206,11 +215,4 @@ function rpcClient($method,$params,$service_port,$address,$rpcUsername,$rpcPassw
 	echo "close OK,</br>";
 	
 }
- 
- 
- 
 ?>
-
-
-
-`
