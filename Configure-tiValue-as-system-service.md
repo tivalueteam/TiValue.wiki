@@ -1,3 +1,4 @@
+Ubuntu 16.04 64-bit
 1. Create a configuration file 
 
    _sudo vim /etc/systemd/system/tivalue.service_
